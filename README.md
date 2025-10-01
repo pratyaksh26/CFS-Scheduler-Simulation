@@ -136,8 +136,3 @@ Initial Tasks in Runqueue:
 
 --- All tasks have completed. Simulation finished. ---
 ```
-
-
-For a deeper dive into the theory and implementation details behind this simulation, check out the accompanying blog post:
-
-➡️ **[Dissecting Linux Schedulers & Implementing Our Toy CFS Scheduler Simulation](https://singhdevhub.bearblog.dev/dissecting-linux-schedulers-implementing-our-toy-cfs_scheduler-simulation/)**
